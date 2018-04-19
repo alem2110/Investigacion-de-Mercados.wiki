@@ -63,3 +63,28 @@ _Esta encuesta durará aproximadamente…”_
 * Preguntas de inicio:
    * Datos generales (que sean pertinentes):
       * Edad (use rangos; hay personas sensibles a proporcionar su edad)
+ 
+         _15-24 años / 25-34 años / 35-45 años..._
+
+      * Sexo
+      * Ocupación (puede poner opciones)
+      * Colonia o zona donde vive
+      * ¿Nombre? = No siempre es necesario. Hay temas sensibles o personales donde el anonimato invita a una mayor honestidad en las respuestas.
+
+* Preguntas filtro:
+   * Detecta a los entrevistados que no están calificados para responder la siguiente pregunta.
+
+_“¿Usted come yogurt?”_
+
+_Si / No_
+
+_(Si respondió afirmativamente, continúe el cuestionario; si no, finalice el cuestionario)_
+
+* Preguntas pivote:
+   * Es una pregunta de filtro que se utiliza para determinar qué versión de pregunta se empleará.
+
+_“¿Usted come yogurt?”_
+
+_Si / No_
+
+_(Si respondió afirmativamente, continúe el en la pregunta 3; si no, pase a la pregunta 10)._
