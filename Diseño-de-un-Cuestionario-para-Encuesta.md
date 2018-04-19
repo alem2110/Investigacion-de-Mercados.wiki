@@ -57,7 +57,8 @@ Este es el inicio de su cuestionario. Aquí se presenta la introducción al cues
    * Incluir tiempo estimado de aplicación (no mienta).
    * Debe estar por escrito como una guía para el encuestador o como introducción para las encuestas autoaplicadas.
 
-               “Buen@s días/tardes. Mi nombre es... y estoy aplicando una encuesta para conocer...
+               “Buen@s días/tardes. Mi nombre es... y estoy aplicando
+               una encuesta para conocer...
                Esta encuesta durará aproximadamente…”
 
 * **Preguntas de inicio:**
@@ -122,7 +123,7 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
             * Después de agotadas sus ideas, es conveniente usar la opción “Otros (por favor, especifique)”; incluya una línea para escribir la respuesta.
 
                   Por favor indique su sabor favorito de yogurt:
-                  Fresa___ Arándanos___ Plátano___ Otros (especifique)_____________________
+                  Fresa___ Arándanos___ Plátano___ Otros (especifique)____________
 
       * **Preguntas de Frecuencia**
          * Se presentan rangos de frecuencia:
