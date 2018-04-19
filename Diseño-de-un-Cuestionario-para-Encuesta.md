@@ -123,7 +123,10 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
             * Después de agotadas sus ideas, es conveniente usar la opción “Otros (por favor, especifique)”; incluya una línea para escribir la respuesta.
 
                   Por favor indique su sabor favorito de yogurt:
-                  Fresa___ Arándanos___ Plátano___ Otros (especifique)____________
+                  ___Fresa
+                  ___Arándanos
+                  ___Plátano
+                  ___ Otros (especifique)_______________
 
       * **Preguntas de Frecuencia**
          * Se presentan rangos de frecuencia:
@@ -133,7 +136,9 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
          * Se presentan rangos temporales.
 
                   ¿Qué tan seguido come yogurt?
-                  Diario___ 3 por semana___ 1 por semana___...
+                  ___Diario
+                  ___3 por semana
+                  ___ 1 por semana...
 
       * **Preguntas de Escalas**
          * Se presentan escalas de un polo a otro.
@@ -142,30 +147,46 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
          * Se puede medir temporalidad
 
                   ¿Qué tan seguido come yogurt?
-                  Siempre___ Casi Siempre___ Ocasionalmente___ Casi nunca___ Nunca___
+                  ___Siempre
+                  ___Casi Siempre
+                  ___Ocasionalmente
+                  ___Casi nunca
+                  ___Nunca
 
          * Se puede medir opinión
 
                   ¿Cómo calificaría nuestro yogurt?
-                  Muy bueno___ Bueno___ Regular___ Malo___ Muy Malo___
+                  ___Muy bueno
+                  ___Bueno
+                  ___Regular
+                  ___Malo
+                  ___Muy Malo
 
          * Se puede medir actitud o postura.
 
                   El yogurt es un producto sano
-                  Totalmente de acuerdo___ De acuerdo___ Indeciso___ En desacuerdo___ Totalmente en desacuerdo___
+                  ___Totalmente de acuerdo
+                  ___De acuerdo
+                  ___Indeciso
+                  ___En desacuerdo
+                  ___Totalmente en desacuerdo
 
          * Se puede medir intención de compra
 
                   ¿Tiene la intención de comprar el yogurt Vaquita Loca?
-                  Definitivamente lo compraré___ Es probable que lo compre___ Indeciso___ Es probable que no lo compre___ 
-                  Definitivamente no lo compraré___
+                  ___Definitivamente lo compraré
+                  ___Es probable que lo compre
+                  ___Indeciso
+                  ___Es probable que no lo compre
+                  ___Definitivamente no lo compraré
 
       * **Preguntas de Jerarquización**
          * Se pide al encuestado que jerarquice las opciones proporcionadas.
          * Puede ser por distintos criterios como: gusto, calidad, disponibilidad, precio, etc.
 
-                  Enumere del 1 al 6 las siguientes marcas de yogurt en base a su calidad, donde 1 es el que más calidad 
-                  tiene y 6 el que menos calidad tiene. No se pueden repetir números.
+                  Enumere del 1 al 6 las siguientes marcas de yogurt en base a su
+                  calidad, donde 1 es el que más calidad tiene y 6 el que menos calidad
+                  tiene. No se pueden repetir números.
                   ___ Vaquita Loca
                   ___ Yogurt Ssabrosso
                   ___ Le Yogure
@@ -185,9 +206,9 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
    * Recuerde siempre proveer el espacio para escribir
 
                   ¿Qué es lo que piensa cuando escucha la marca “Vaquita Loca”?
-                  ________________________________________________________________________________________
-                  ________________________________________________________________________________________
-                  ________________________________________________________________________________________
+                  _______________________________________________________________
+                  _______________________________________________________________
+                  _______________________________________________________________
 
 ### Cierre
 Esta es la última sección del cuestionario. Para hacer un cierre adecuado, considere lo siguiente:
