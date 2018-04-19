@@ -76,14 +76,16 @@ Este es el inicio de su cuestionario. Aquí se presenta la introducción al cues
 
                “¿Usted come yogurt?”
                Si___  No___
-               (Si respondió afirmativamente, continúe el cuestionario; si no, finalice el cuestionario)
+               (Si respondió afirmativamente, continúe el cuestionario;
+               si no, finalice el cuestionario)
 
 * **Preguntas pivote:**
    * Es una pregunta de filtro que se utiliza para determinar qué versión de pregunta se empleará.
 
                “¿Usted come yogurt?”
                Si___  No___
-               (Si respondió afirmativamente, continúe el en la pregunta 3; si no, pase a la pregunta 10).
+               (Si respondió afirmativamente, continúe el en la pregunta 3;
+               si no, pase a la pregunta 10).
 
 ### Cuerpo
 En esta sección se incluyen todas las preguntas que miden los aspectos necesarios para cumplir con los objetivos de la investigación. Es muy importante dividirlas en temas específicos, separando, por ejemplo, las preguntas relacionadas con las características del producto de las preguntas relacionadas con publicidad y promoción.
