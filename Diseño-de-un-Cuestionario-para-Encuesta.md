@@ -171,6 +171,14 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___En desacuerdo
                   ___Totalmente en desacuerdo
 
+         * Se puede medir importancia de una variable.
+                  En la compra de un yogurt, ¿qué tan importante es la variedad de sabores?
+                  ___Muy importante
+                  ___Importante
+                  ___Moderadamente importante
+                  ___ Poco importante
+                  ___Nada importante
+
          * Se puede medir intención de compra
 
                   ¿Tiene la intención de comprar el yogurt Vaquita Loca?
