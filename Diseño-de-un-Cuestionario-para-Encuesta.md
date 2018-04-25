@@ -144,7 +144,7 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
          * Se presentan escalas de un polo a otro.
          * Siempre deben ser opciones impares: 3, 5, 7, 9 opciones.
 
-         * Se puede medir temporalidad
+         * Se puede medir temporalidad o frecuencia
 
                   ¿Qué tan seguido come yogurt?
                   ___Siempre
@@ -153,7 +153,7 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___Casi nunca
                   ___Nunca
 
-         * Se puede medir opinión
+         * Se puede medir opinión o calidad
 
                   ¿Cómo calificaría nuestro yogurt?
                   ___Muy bueno
