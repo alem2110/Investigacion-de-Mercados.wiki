@@ -79,6 +79,10 @@ Este es el inicio de su cuestionario. Aquí se presenta la introducción al cues
                Si___  No___
                (Si respondió afirmativamente, continúe el cuestionario;
                si no, finalice el cuestionario)
+Diana Yáñez
+1.- ¿Usted toma café?
+Si___  No___
+(Si usted respondió que Si, continué el cuestionario; si contesto que no, finalice el cuestionario)
 
 * **Preguntas pivote:**
    * Es una pregunta de filtro que se utiliza para determinar qué versión de pregunta se empleará.
@@ -87,6 +91,23 @@ Este es el inicio de su cuestionario. Aquí se presenta la introducción al cues
                Si___  No___
                (Si respondió afirmativamente, continúe el en la pregunta 3;
                si no, pase a la pregunta 10).
+Diana Yáñez
+1.- ¿Usted toma café?
+Si___   No____
+(Si usted respondió que si, continué en la pregunta 2; si no, pase a la pregunta 8).
+
+2.- ¿ Qué tipo de café bebe usted?
+__ Americano
+__ Espresso/Expresso
+__ Capuchino
+__ Caffe Latte
+__ Café Moca (Mokaccino)
+__ Café Con leche
+__ Otro, Especifique: ______________
+8.-¿ Ha asistido a alguna cafetería a ingerir otro producto que no sea café?
+Si___      No___
+
+
 
 ### Cuerpo
 En esta sección se incluyen todas las preguntas que miden los aspectos necesarios para cumplir con los objetivos de la investigación. Es muy importante dividirlas en temas específicos, separando, por ejemplo, las preguntas relacionadas con las características del producto de las preguntas relacionadas con publicidad y promoción.
@@ -112,6 +133,10 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
 
                   “¿Compraría nuestra marca?”
                   Si___  No___
+Diana Yáñez
+¿Suele ir a cafeterías?
+Si____ No____
+
 
       * **Preguntas de Opción múltiple (una o varias opciones)**
          * Se ofrecen opciones de respuesta.
@@ -139,6 +164,21 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___Diario
                   ___3 por semana
                   ___ 1 por semana...
+Diana Yáñez 
+2.- ¿ Qué tipo de café bebe usted?
+__ Americano
+__ Espresso/Expresso
+__ Capuchino
+__ Caffe Latte
+__ Café Moca (Mokaccino)
+__ Café Con leche
+__ Otro, Especifique: ______________
+
+
+¿Cuántas tazas de café toma al día ?
+__ 1 a 2 tazas
+__ 3 a 5 tazas
+__ Más de 5 tazas
 
       * **Preguntas de Escalas**
          * Se presentan escalas de un polo a otro.
@@ -152,6 +192,13 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___Ocasionalmente
                   ___Casi nunca
                   ___Nunca
+Diana Yáñez
+ ¿Qué tan seguido asiste a cafeterías?
+___Siempre
+___Casi Siempre
+___Ocasionalmente
+___Casi nunca
+___Nunca
 
          * Se puede medir opinión o calidad
 
@@ -161,6 +208,14 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___Regular
                   ___Malo
                   ___Muy Malo
+Diana Yáñez
+¿Cómo calificaría al café de origen mexicano?
+___Muy bueno
+___Bueno
+___Regular
+___Malo
+___Muy Malo
+
 
          * Se puede medir actitud o postura.
 
@@ -170,6 +225,13 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___Indeciso
                   ___En desacuerdo
                   ___Totalmente en desacuerdo
+Diana Yáñez
+Considera usted el café como una bebida saludable
+ ___Totalmente de acuerdo
+ ___De acuerdo
+ ___Indeciso
+ ___En desacuerdo
+ ___Totalmente en desacuerdo
 
          * Se puede medir importancia de una variable.
 
@@ -180,6 +242,13 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___Moderadamente importante
                   ___ Poco importante
                   ___Nada importante
+Diana Yáñez
+¿ Que tan importante es para usted que las cafeterías ofrezcan variedad de presentaciones y sabores en las bebidas que contengan café?
+___Muy importante
+___Importante
+___Moderadamente importante
+___Poco importante
+___Nada importante
 
          * Se puede medir intención de compra
 
@@ -189,6 +258,13 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___Indeciso
                   ___Es probable que no lo compre
                   ___Definitivamente no lo compraré
+Diana Yáñez
+¿Tiene intenciones usted de asistir a la cafetería "Dolce" ?
+___Es probable que asista
+___Indeciso
+___Es probable que no asista
+___Definitivamente asistire
+
 
       * **Preguntas de Jerarquización**
          * Se pide al encuestado que jerarquice las opciones proporcionadas.
@@ -202,6 +278,20 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   ___ Le Yogure
                   ___ Cremosito Sabrosito
                   ___ Naturíssimo
+Diana Yañez
+En una escala del 1 al 7, siendo 1 poco preferido y 7 muy preferido, ¿cuáles de estos atributos prefieres que contenga una cafetería?
+
+___Acceso a WiFi	
+___Buen café y bebidas
+___Buenos desayunos
+___Buenos postres
+___Buen ambiente
+___Música en vivo 
+___Estacionamiento
+___Delivery	
+				
+						
+
 
 * **Preguntas Abiertas (no estructuradas):**
    * En la respuesta el entrevistado puede **expresarse libremente**.
@@ -219,6 +309,15 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                   _______________________________________________________________
                   _______________________________________________________________
                   _______________________________________________________________
+
+
+Diana Yañez
+¿Cuál sido la experiencia mas gratificante que tuviste durante tu estancia en nuestra Cafetería "Dolce"?
+_____________________________________________________________________________________________________
+_____________________________________________________________________________________________________
+_____________________________________________________________________________________________________
+
+
 
 ### Cierre
 Esta es la última sección del cuestionario. Para hacer un cierre adecuado, considere lo siguiente:
