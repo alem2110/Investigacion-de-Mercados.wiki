@@ -60,7 +60,7 @@ Este es el inicio de su cuestionario. Aquí se presenta la introducción al cues
                “Buen@s días/tardes. Mi nombre es... y estoy aplicando
                una encuesta para conocer...
                Esta encuesta durará aproximadamente…”
-
+Juan Pablo Cerda: Buen día mi nombre es Juan Pablo Cerda y estamos realizando una encuesta sobre servicio y preferencia de lugares para jugar billar y/o convivencia en eventos deportivos. ¿Sería tan amable de brindarnos 5 minutos de su tiempo?
 * **Preguntas de inicio:**
    * Datos generales (que sean pertinentes):
       * Edad (use rangos; hay personas sensibles a proporcionar su edad)
@@ -85,9 +85,12 @@ Si___  No___
 (Si usted respondió que Si, continué el cuestionario; si contesto que no, finalice el cuestionario)
 Alejandro Meza
 1.-.- ¿Le gustan las hamburguesas? (de ser ¨sí´ pase a la siguiente pregunta, de ser ¨no pase a la pregunta 3
+Juan Pablo Cerda
+¿Le gusta jugar billar? (en caso de responder NO, finalice la encuesta)
+Si___  No___
+
 * **Preguntas pivote:**
    * Es una pregunta de filtro que se utiliza para determinar qué versión de pregunta se empleará.
-
                “¿Usted come yogurt?”
                Si___  No___
                (Si respondió afirmativamente, continúe el en la pregunta 3;
@@ -123,6 +126,10 @@ __ Otro, Especifique: ______________
 8.-¿ Ha asistido a alguna cafetería a ingerir otro producto que no sea café?
 Si___      No___
 
+Juan Pablo Cerda
+¿Le gusta jugar billar? (en caso de responder NO, finalice la encuesta)
+	_____ Sí                                                   _____ No
+	
 
 
 ### Cuerpo
@@ -154,6 +161,12 @@ Diana Yáñez
 Si____ No____
 Alejandro Meza
 ¿Conoce usted  a jairs burgers?
+
+Juan Pablo Cerda
+¿Conoce Pool & Billards?
+(En caso de responder NO pase a la pregunta 21)
+_____ Sí                                           _____ No
+		
 
 
       * **Preguntas de Opción múltiple (una o varias opciones)**
@@ -205,6 +218,10 @@ __ 1 a 2 tazas
 __ 3 a 5 tazas
 __ Más de 5 tazas
 
+Juan Pablo Cerda
+¿Con quién acostumbra visitarnos?
+_____ Familia              _____ Amigos              _____ Compañeros de trabajo
+
       * **Preguntas de Escalas**
          * Se presentan escalas de un polo a otro.
          * Siempre deben ser opciones impares: 3, 5, 7, 9 opciones.
@@ -228,6 +245,11 @@ Alejandro Meza
 ¿Qué tan seguido come en  jairs burguers?
 ___Casi siempre ___ocasionalmente ___  nunca
 
+Juan Pablo Cerda
+¿Con qué frecuencia en el mes acude a jugar billar?
+_____ 1 vez    _____ 2 veces	_____ 3 ó más veces
+
+
 
          * Se puede medir opinión o calidad
 
@@ -248,6 +270,9 @@ Alejandro Meza
 ¿Cómo calificaría la comida de jairs burgers?
 ___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
 
+Juan Pablo Cerda
+¿Cómo califica el servicio del pesonal de Pool & Billards?
+___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
          * Se puede medir actitud o postura.
 
                   El yogurt es un producto sano
@@ -263,6 +288,14 @@ Considera usted el café como una bebida saludable
  ___Indeciso
  ___En desacuerdo
  ___Totalmente en desacuerdo
+
+Juan Pablo Cerda
+¿Qué tan divertido considera usted jugar billar?
+___ Muy Divertido
+___ Divertido
+___ Solo juego por hobbie
+___ Nada Divertido
+___ Solo juego por desestres
 
          * Se puede medir importancia de una variable.
 
@@ -284,6 +317,13 @@ Alejandro Meza
 ¿Qué tan importante es incluir en el menú carne de trompo?
 ___Importante  ___ Poco importante     ___Nada importante
 
+Juan Pablo Cerda
+En base a la experiencia, ¿Qué tan importante es para usted la relación precio/calidad?
+	_____ Muy importante.
+	_____ Importante.
+	_____ Poco importante.
+	_____Nada importante.
+	_____Indistinto.
 
          * Se puede medir intención de compra
 
@@ -300,6 +340,12 @@ ___Indeciso
 ___Es probable que no asista
 ___Definitivamente asistire
 
+Juan Pablo Cerda
+¿Le gustaria asistir a un open house de Pool & Billards?
+___ Definitivamente No
+___ Lo podría considerar
+___ Es probable que asista
+___ Definitivamente asistire
 
       * **Preguntas de Jerarquización**
          * Se pide al encuestado que jerarquice las opciones proporcionadas.
@@ -328,7 +374,14 @@ Alejandro Meza
 En una escala del 1 al 5,siendo 5 la calificacion mas alta y 1 la calificacion mas baja, ¿que es lo que más le gusta de jairs burgers'
 __sabor __calidad __ precio__ servicio __variedad 
 
-
+Juan Pablo Cerda 
+Enumere del 1 al 5 que es lo que más le gusta del Pool & Billards
+	(Donde 5 es el máximo y 1 el mínimo)
+	_____ El ambiente
+	_____ La comida
+	_____ El servicio
+	_____ La ubicación
+	_____ Las promociones
 				
 						
 
@@ -360,6 +413,9 @@ Alejandro Meza
 Para finalizar, hay algo que usted considere que tiene que mejorar jairs Burger.
 ________________________________________________________________________________________________________________________________________________________________
 
+Juan Pablo Cerda
+Por ultimo, ¿tiene alguna sugerencia que nos permita mejorar el servicio que brindamos en Pool & Billards?
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 ### Cierre
 Esta es la última sección del cuestionario. Para hacer un cierre adecuado, considere lo siguiente:
