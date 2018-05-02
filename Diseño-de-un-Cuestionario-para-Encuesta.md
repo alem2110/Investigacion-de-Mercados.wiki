@@ -83,7 +83,8 @@ Diana Yáñez
 1.- ¿Usted toma café?
 Si___  No___
 (Si usted respondió que Si, continué el cuestionario; si contesto que no, finalice el cuestionario)
-
+Alejandro Meza
+1.-.- ¿Le gustan las hamburguesas? (de ser ¨sí´ pase a la siguiente pregunta, de ser ¨no pase a la pregunta 3
 * **Preguntas pivote:**
    * Es una pregunta de filtro que se utiliza para determinar qué versión de pregunta se empleará.
 
@@ -91,6 +92,21 @@ Si___  No___
                Si___  No___
                (Si respondió afirmativamente, continúe el en la pregunta 3;
                si no, pase a la pregunta 10).
+Alejandro Meza
+2.- ¿Qué tipo de hamburguesa le gusta?
+__res
+__pollo
+__con trompo
+__con salchicha para asar
+__otro, especifique____
+Alejandro Meza
+3.-Qué otro platillo le gusta para cenar. 
+__tacos
+__tortas
+__alitas
+__pizza
+__otro
+
 Diana Yáñez
 1.- ¿Usted toma café?
 Si___   No____
@@ -136,6 +152,8 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
 Diana Yáñez
 ¿Suele ir a cafeterías?
 Si____ No____
+Alejandro Meza
+¿Conoce usted  a jairs burgers?
 
 
       * **Preguntas de Opción múltiple (una o varias opciones)**
@@ -164,6 +182,13 @@ Si____ No____
                   ___Diario
                   ___3 por semana
                   ___ 1 por semana...
+Alejandro Meza
+4.-¿Con que frecuencia consume Comida fuera de casa?
+__1 vez a la semana  __2 veces a la semana  3__veces a la semana 
+Alejandro Meza
+5.-¿ Cuando lo hace cuál es su primer opción para cenar?
+__hamburguesas __tacos __pizza __tortas __otro, especifique___
+
 Diana Yáñez 
 2.- ¿ Qué tipo de café bebe usted?
 __ Americano
@@ -199,6 +224,10 @@ ___Casi Siempre
 ___Ocasionalmente
 ___Casi nunca
 ___Nunca
+Alejandro Meza
+¿Qué tan seguido come en  jairs burguers?
+___Casi siempre ___ocasionalmente ___  nunca
+
 
          * Se puede medir opinión o calidad
 
@@ -215,7 +244,9 @@ ___Bueno
 ___Regular
 ___Malo
 ___Muy Malo
-
+Alejandro Meza
+¿Cómo calificaría la comida de jairs burgers?
+___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
 
          * Se puede medir actitud o postura.
 
@@ -249,6 +280,10 @@ ___Importante
 ___Moderadamente importante
 ___Poco importante
 ___Nada importante
+Alejandro Meza
+¿Qué tan importante es incluir en el menú carne de trompo?
+___Importante  ___ Poco importante     ___Nada importante
+
 
          * Se puede medir intención de compra
 
@@ -289,6 +324,11 @@ ___Buen ambiente
 ___Música en vivo 
 ___Estacionamiento
 ___Delivery	
+Alejandro Meza
+En una escala del 1 al 5,siendo 5 la calificacion mas alta y 1 la calificacion mas baja, ¿que es lo que más le gusta de jairs burgers'
+__sabor __calidad __ precio__ servicio __variedad 
+
+
 				
 						
 
@@ -316,7 +356,9 @@ Diana Yañez
 _____________________________________________________________________________________________________
 _____________________________________________________________________________________________________
 _____________________________________________________________________________________________________
-
+Alejandro Meza
+Para finalizar, hay algo que usted considere que tiene que mejorar jairs Burger.
+________________________________________________________________________________________________________________________________________________________________
 
 
 ### Cierre
