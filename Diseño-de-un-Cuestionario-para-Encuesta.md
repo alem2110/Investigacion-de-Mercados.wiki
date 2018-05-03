@@ -82,15 +82,20 @@ Leticia Flores: Hola, buenas tardes mi nombre es Leticia Flores y estoy realizan
                Si___  No___
                (Si respondió afirmativamente, continúe el cuestionario;
                si no, finalice el cuestionario)
-Diana Yáñez
-1.- ¿Usted toma café?
-Si___  No___
-(Si usted respondió que Si, continué el cuestionario; si contesto que no, finalice el cuestionario)
-Alejandro Meza
-1.-.- ¿Le gustan las hamburguesas? (de ser ¨sí´ pase a la siguiente pregunta, de ser ¨no pase a la pregunta 3
-Juan Pablo Cerda
-¿Le gusta jugar billar? (en caso de responder NO, finalice la encuesta)
-Si___  No___
+
+               Diana Yáñez
+               1.- ¿Usted toma café?
+               Si___  No___
+               (Si usted respondió que Si, continué el cuestionario;
+               si contesto que no, finalice el cuestionario)
+
+               Alejandro Meza
+               1.-.- ¿Le gustan las hamburguesas? (de ser ¨sí´ pase a
+               la siguiente pregunta, de ser ¨no pase a la pregunta 3
+
+               Juan Pablo Cerda
+               ¿Le gusta jugar billar? (en caso de responder NO, finalice la encuesta)
+               Si___  No___
 
 1.- ¿Le gusta jugar billar o ver los partidos de su deporte favorito por tv?
  (Si respondió afirmativamente, continúe con la encuesta;
@@ -102,43 +107,50 @@ Si___  No___
                Si___  No___
                (Si respondió afirmativamente, continúe el en la pregunta 3;
                si no, pase a la pregunta 10).
-Alejandro Meza
-2.- ¿Qué tipo de hamburguesa le gusta?
-__res
-__pollo
-__con trompo
-__con salchicha para asar
-__otro, especifique____
-Alejandro Meza
-3.-Qué otro platillo le gusta para cenar. 
-__tacos
-__tortas
-__alitas
-__pizza
-__otro
 
-Diana Yáñez
-1.- ¿Usted toma café?
-Si___   No____
-(Si usted respondió que si, continué en la pregunta 2; si no, pase a la pregunta 8).
+               Alejandro Meza
+               2.- ¿Qué tipo de hamburguesa le gusta?
+               __res
+               __pollo
+               __con trompo
+               __con salchicha para asar
+               __otro, especifique____
 
-Leticia Flores: 1.- ¿Le gusta jugar  billar?
-(Si usted respondió que si, continué en la pregunta 2; si no, pase a la pregunta 8)
+               Alejandro Meza
+               3.-Qué otro platillo le gusta para cenar. 
+               __tacos
+               __tortas
+               __alitas
+               __pizza
+               __otro
 
-2.- ¿ Qué tipo de café bebe usted?
-__ Americano
-__ Espresso/Expresso
-__ Capuchino
-__ Caffe Latte
-__ Café Moca (Mokaccino)
-__ Café Con leche
-__ Otro, Especifique: ______________
-8.-¿ Ha asistido a alguna cafetería a ingerir otro producto que no sea café?
-Si___      No___
+               Diana Yáñez
+               1.- ¿Usted toma café?
+               Si___   No____
+               (Si usted respondió que si, continué en la pregunta 2;
+               si no, pase a la pregunta 8).
 
-Juan Pablo Cerda
-¿Le gusta jugar billar? (en caso de responder NO, finalice la encuesta)
-	_____ Sí                                                   _____ No
+               Leticia Flores: 1.- ¿Le gusta jugar  billar?
+               (Si usted respondió que si, continué en la pregunta 2;
+               si no, pase a la pregunta 8)
+
+               2.- ¿ Qué tipo de café bebe usted?
+               __ Americano
+               __ Espresso/Expresso
+               __ Capuchino
+               __ Caffe Latte
+               __ Café Moca (Mokaccino)
+               __ Café Con leche
+               __ Otro, Especifique: ______________
+
+               8.-¿ Ha asistido a alguna cafetería a ingerir
+               otro producto que no sea café?
+               Si___      No___
+
+               Juan Pablo Cerda
+               ¿Le gusta jugar billar? (en caso de responder NO, 
+               finalice la encuesta)
+               _____ Sí _____ No
 	
 
 
@@ -166,21 +178,22 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
 
                   “¿Compraría nuestra marca?”
                   Si___  No___
-Diana Yáñez
-¿Suele ir a cafeterías?
-Si____ No____
-Alejandro Meza
-¿Conoce usted  a jairs burgers?
 
-Juan Pablo Cerda
-¿Conoce Pool & Billards?
-(En caso de responder NO pase a la pregunta 21)
-_____ Sí                                           _____ No
+               Diana Yáñez
+               ¿Suele ir a cafeterías?
+               Si____ No____
+
+               Alejandro Meza
+               ¿Conoce usted  a jairs burgers?
+
+               Juan Pablo Cerda
+               ¿Conoce Pool & Billards?
+               (En caso de responder NO pase a la pregunta 21)
+               _____ Sí _____ No
 		
-Leticia Flores:
-¿Recomendaría Pool & Billards?
-
-Si______ No_______
+               Leticia Flores:
+               ¿Recomendaría Pool & Billards?
+               Si______ No_______
 
       * **Preguntas de Opción múltiple (una o varias opciones)**
          * Se ofrecen opciones de respuesta.
@@ -208,36 +221,39 @@ Si______ No_______
                   ___Diario
                   ___3 por semana
                   ___ 1 por semana...
-Alejandro Meza
-4.-¿Con que frecuencia consume Comida fuera de casa?
-__1 vez a la semana  __2 veces a la semana  3__veces a la semana 
-Alejandro Meza
-5.-¿ Cuando lo hace cuál es su primer opción para cenar?
-__hamburguesas __tacos __pizza __tortas __otro, especifique___
 
-Diana Yáñez 
-2.- ¿ Qué tipo de café bebe usted?
-__ Americano
-__ Espresso/Expresso
-__ Capuchino
-__ Caffe Latte
-__ Café Moca (Mokaccino)
-__ Café Con leche
-__ Otro, Especifique: ______________
+               Alejandro Meza
+               4.-¿Con que frecuencia consume Comida fuera de casa?
+               __1 vez a la semana  __2 veces a la semana  3__veces a la semana 
+
+               Alejandro Meza
+               5.-¿ Cuando lo hace cuál es su primer opción para cenar?
+               __hamburguesas __tacos __pizza __tortas __otro, especifique___
+
+               Diana Yáñez 
+               2.- ¿ Qué tipo de café bebe usted?
+               __ Americano
+               __ Espresso/Expresso
+               __ Capuchino
+               __ Caffe Latte
+               __ Café Moca (Mokaccino)
+               __ Café Con leche
+               __ Otro, Especifique: ______________
 
 
-¿Cuántas tazas de café toma al día ?
-__ 1 a 2 tazas
-__ 3 a 5 tazas
-__ Más de 5 tazas
+               ¿Cuántas tazas de café toma al día ?
+               __ 1 a 2 tazas
+               __ 3 a 5 tazas
+               __ Más de 5 tazas
 
-Juan Pablo Cerda
-¿Con quién acostumbra visitarnos?
-_____ Familia              _____ Amigos              _____ Compañeros de trabajo
+               Juan Pablo Cerda
+               ¿Con quién acostumbra visitarnos?
+               _____ Familia _____ Amigos _____ Compañeros de trabajo
 
-Leticia Flores
-¿Que lugares de billar conoce usted?
-Bola 8_____  Pool & Billards_______ Rockola_____ Otro (especifique)__________
+               Leticia Flores
+               ¿Que lugares de billar conoce usted?
+               Bola 8_____  Pool & Billards_______ Rockola_____
+               Otro (especifique)__________
 
 
       * **Preguntas de Escalas**
@@ -252,25 +268,26 @@ Bola 8_____  Pool & Billards_______ Rockola_____ Otro (especifique)__________
                   ___Ocasionalmente
                   ___Casi nunca
                   ___Nunca
-Diana Yáñez
- ¿Qué tan seguido asiste a cafeterías?
-___Siempre
-___Casi Siempre
-___Ocasionalmente
-___Casi nunca
-___Nunca
-Alejandro Meza
-¿Qué tan seguido come en  jairs burguers?
-___Casi siempre ___ocasionalmente ___  nunca
 
-Juan Pablo Cerda
-¿Con qué frecuencia en el mes acude a jugar billar?
-_____ 1 vez    _____ 2 veces	_____ 3 ó más veces
+               Diana Yáñez
+               ¿Qué tan seguido asiste a cafeterías?
+               ___Siempre
+               ___Casi Siempre
+               ___Ocasionalmente
+               ___Casi nunca
+               ___Nunca
 
+               Alejandro Meza
+               ¿Qué tan seguido come en  jairs burguers?
+               ___Casi siempre ___ocasionalmente ___  nunca
 
-Leticia Flores
-¿Con que frecuencia al mes vivista Pool & Billards?
-1 Vez_____ 2 Veces______ 3 veces________ Otro______
+               Juan Pablo Cerda
+               ¿Con qué frecuencia en el mes acude a jugar billar?
+               _____ 1 vez    _____ 2 veces	_____ 3 ó más veces
+
+               Leticia Flores
+               ¿Con que frecuencia al mes vivista Pool & Billards?
+               1 Vez_____ 2 Veces______ 3 veces________ Otro______
 
          * Se puede medir opinión o calidad
 
@@ -280,24 +297,24 @@ Leticia Flores
                   ___Regular
                   ___Malo
                   ___Muy Malo
-Diana Yáñez
-¿Cómo calificaría al café de origen mexicano?
-___Muy bueno
-___Bueno
-___Regular
-___Malo
-___Muy Malo
-Alejandro Meza
-¿Cómo calificaría la comida de jairs burgers?
-___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
 
-Juan Pablo Cerda
-¿Cómo califica el servicio del pesonal de Pool & Billards?
-___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
+               Diana Yáñez
+               ¿Cómo calificaría al café de origen mexicano?
+               ___Muy bueno
+               ___Bueno
+               ___Regular
+               ___Malo
+               ___Muy Malo
+
+               Alejandro Meza
+               ¿Cómo calificaría la comida de jairs burgers?
+               ___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
+
+               Juan Pablo Cerda
+               ¿Cómo califica el servicio del pesonal de Pool & Billards?
+               ___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
+
          * Se puede medir actitud o postura.
-Leticia Flores
-¿Como califica nuestro servicio de alimentos?
-Muy bueno_____ Bueno_____ Regular____ Malo______ Muy Malo________
 
                   El yogurt es un producto sano
                   ___Totalmente de acuerdo
@@ -305,25 +322,31 @@ Muy bueno_____ Bueno_____ Regular____ Malo______ Muy Malo________
                   ___Indeciso
                   ___En desacuerdo
                   ___Totalmente en desacuerdo
-Diana Yáñez
-Considera usted el café como una bebida saludable
- ___Totalmente de acuerdo
- ___De acuerdo
- ___Indeciso
- ___En desacuerdo
- ___Totalmente en desacuerdo
 
-Juan Pablo Cerda
-¿Qué tan divertido considera usted jugar billar?
-___ Muy Divertido
-___ Divertido
-___ Solo juego por hobbie
-___ Nada Divertido
-___ Solo juego por desestres
+               Leticia Flores
+               ¿Como califica nuestro servicio de alimentos?
+               Muy bueno_____ Bueno_____ Regular____ Malo______ Muy Malo________
 
-Leticia Flores
-¿Cree que nuestras instalaciones estan bien ubicadas?
-Totalmente de acuerdo_____ De acuerdo______  En desacuerdo______ Totalmente en desacuerdo________
+               Diana Yáñez
+               Considera usted el café como una bebida saludable
+                ___Totalmente de acuerdo
+                ___De acuerdo
+                ___Indeciso
+                ___En desacuerdo
+                ___Totalmente en desacuerdo
+
+               Juan Pablo Cerda
+               ¿Qué tan divertido considera usted jugar billar?
+               ___ Muy Divertido
+               ___ Divertido
+               ___ Solo juego por hobbie
+               ___ Nada Divertido
+               ___ Solo juego por desestres
+
+               Leticia Flores
+               ¿Cree que nuestras instalaciones estan bien ubicadas?
+               Totalmente de acuerdo_____ De acuerdo______ 
+               En desacuerdo______ Totalmente en desacuerdo________
 
 
          * Se puede medir importancia de una variable.
@@ -335,27 +358,34 @@ Totalmente de acuerdo_____ De acuerdo______  En desacuerdo______ Totalmente en d
                   ___Moderadamente importante
                   ___ Poco importante
                   ___Nada importante
-Diana Yáñez
-¿ Que tan importante es para usted que las cafeterías ofrezcan variedad de presentaciones y sabores en las bebidas que contengan café?
-___Muy importante
-___Importante
-___Moderadamente importante
-___Poco importante
-___Nada importante
-Alejandro Meza
-¿Qué tan importante es incluir en el menú carne de trompo?
-___Importante  ___ Poco importante     ___Nada importante
 
-Juan Pablo Cerda
-En base a la experiencia, ¿Qué tan importante es para usted la relación precio/calidad?
-	_____ Muy importante.
-	_____ Importante.
-	_____ Poco importante.
-	_____Nada importante.
-	_____Indistinto.
-Leticia Flores
-¿Que tan importante es para usted que tengamos más promociones?
-Muy importante_____  Importante_____ Poco Importante_____ Nada importante_______
+               Diana Yáñez
+               ¿ Que tan importante es para usted que las cafeterías
+               ofrezcan variedad de presentaciones y sabores en las bebidas
+               que contengan café?
+               ___Muy importante
+               ___Importante
+               ___Moderadamente importante
+               ___Poco importante
+               ___Nada importante
+
+               Alejandro Meza
+               ¿Qué tan importante es incluir en el menú carne de trompo?
+               ___Importante  ___ Poco importante     ___Nada importante
+
+               Juan Pablo Cerda
+               En base a la experiencia, ¿Qué tan importante es para usted
+               la relación precio/calidad?
+               	_____ Muy importante.
+               	_____ Importante.
+               	_____ Poco importante.
+               	_____Nada importante.
+               	_____Indistinto.
+
+               Leticia Flores
+               ¿Que tan importante es para usted que tengamos más promociones?
+               Muy importante_____  Importante_____ Poco Importante_____
+               Nada importante_______
 
 
          * Se puede medir intención de compra
@@ -366,23 +396,25 @@ Muy importante_____  Importante_____ Poco Importante_____ Nada importante_______
                   ___Indeciso
                   ___Es probable que no lo compre
                   ___Definitivamente no lo compraré
-Diana Yáñez
-¿Tiene intenciones usted de asistir a la cafetería "Dolce" ?
-___Es probable que asista
-___Indeciso
-___Es probable que no asista
-___Definitivamente asistire
 
-Juan Pablo Cerda
-¿Le gustaria asistir a un open house de Pool & Billards?
-___ Definitivamente No
-___ Lo podría considerar
-___ Es probable que asista
-___ Definitivamente asistire
+               Diana Yáñez
+               ¿Tiene intenciones usted de asistir a la cafetería "Dolce" ?
+               ___Es probable que asista
+               ___Indeciso
+               ___Es probable que no asista
+               ___Definitivamente asistiré
 
-Leticia Flores
-¿Le gustaría asistir a un toreno de billar?
-Definitivamente asistiria____ Es probable que asista____ Estoy indeciso___Es probable que no asista____ No asistiria___ 
+               Juan Pablo Cerda
+               ¿Le gustaria asistir a un open house de Pool & Billards?
+               ___ Definitivamente No
+               ___ Lo podría considerar
+               ___ Es probable que asista
+               ___ Definitivamente asistiré
+
+               Leticia Flores
+               ¿Le gustaría asistir a un toreno de billar?
+               Definitivamente asistiria____ Es probable que asista____
+               Estoy indeciso___Es probable que no asista____ No asistiria___ 
 
       * **Preguntas de Jerarquización** 
          * Se pide al encuestado que jerarquice las opciones proporcionadas.
@@ -396,39 +428,42 @@ Definitivamente asistiria____ Es probable que asista____ Estoy indeciso___Es pro
                   ___ Le Yogure
                   ___ Cremosito Sabrosito
                   ___ Naturíssimo
-Diana Yañez
-En una escala del 1 al 7, siendo 1 poco preferido y 7 muy preferido, ¿cuáles de estos atributos prefieres que contenga una cafetería?
 
-___Acceso a WiFi	
-___Buen café y bebidas
-___Buenos desayunos
-___Buenos postres
-___Buen ambiente
-___Música en vivo 
-___Estacionamiento
-___Delivery	
-Alejandro Meza
-En una escala del 1 al 5,siendo 5 la calificacion mas alta y 1 la calificacion mas baja, ¿que es lo que más le gusta de jairs burgers'
-__sabor __calidad __ precio__ servicio __variedad 
+               Diana Yañez
+               En una escala del 1 al 7, siendo 1 poco preferido y
+               7 muy preferido, ¿cuáles de estos atributos prefieres que contenga
+               una cafetería?
+               ___Acceso a WiFi	
+               ___Buen café y bebidas
+               ___Buenos desayunos
+               ___Buenos postres
+               ___Buen ambiente
+               ___Música en vivo 
+               ___Estacionamiento
+               ___Delivery	
 
-Juan Pablo Cerda 
-Enumere del 1 al 5 que es lo que más le gusta del Pool & Billards
-	(Donde 5 es el máximo y 1 el mínimo)
-	_____ El ambiente
-	_____ La comida
-	_____ El servicio
-	_____ La ubicación
-	_____ Las promociones
+               Alejandro Meza
+               En una escala del 1 al 5,siendo 5 la calificacion mas alta y 1 la
+               calificacion mas baja, ¿que es lo que más le gusta de jairs burgers'
+               __sabor __calidad __ precio__ servicio __variedad 
+
+               Juan Pablo Cerda 
+               Enumere del 1 al 5 que es lo que más le gusta del Pool & Billards
+               	(Donde 5 es el máximo y 1 el mínimo)
+               	_____ El ambiente
+               	_____ La comida
+               	_____ El servicio
+               	_____ La ubicación
+               	_____ Las promociones
 				
-Leticia Flores
-Enumere del 1 al 5 que es lo que busca en un billar
-(Donde 1 es el valor máximo y 5 el valor minimo)
-
-____ Las instalaciones
-____ Los alimentos
-____ El horario
-____ El servicio
-____ Las promociones
+               Leticia Flores
+               Enumere del 1 al 5 que es lo que busca en un billar
+               (Donde 1 es el valor máximo y 5 el valor minimo)
+               ____ Las instalaciones
+               ____ Los alimentos
+               ____ El horario
+               ____ El servicio
+               ____ Las promociones
 					
 
 
@@ -450,22 +485,21 @@ ____ Las promociones
                   _______________________________________________________________
 
 
-Diana Yañez
-¿Cuál sido la experiencia mas gratificante que tuviste durante tu estancia en nuestra Cafetería "Dolce"?
-_____________________________________________________________________________________________________
-_____________________________________________________________________________________________________
-_____________________________________________________________________________________________________
-Alejandro Meza
-Para finalizar, hay algo que usted considere que tiene que mejorar jairs Burger.
-________________________________________________________________________________________________________________________________________________________________
+               Diana Yañez
+               ¿Cuál sido la experiencia mas gratificante que tuviste durante tu
+               estancia en nuestra Cafetería "Dolce"?
 
-Juan Pablo Cerda
-Por ultimo, ¿tiene alguna sugerencia que nos permita mejorar el servicio que brindamos en Pool & Billards?
-____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+               Alejandro Meza
+               Para finalizar, hay algo que usted considere que tiene que mejorar
+               jairs Burger.
 
-Leticia Flores
-Tiene algun comentario que nos pueda ayudar a mejorar nuestro servicio
-_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________. 
+               Juan Pablo Cerda
+               Por ultimo, ¿tiene alguna sugerencia que nos permita mejorar el servicio
+               que brindamos en Pool & Billards?
+
+               Leticia Flores
+               Tiene algun comentario que nos pueda ayudar a mejorar nuestro servicio
+
 ### Cierre
 Esta es la última sección del cuestionario. Para hacer un cierre adecuado, considere lo siguiente:
 * Termine la encuesta con un agradecimiento.
