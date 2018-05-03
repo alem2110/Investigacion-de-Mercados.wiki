@@ -61,6 +61,9 @@ Este es el inicio de su cuestionario. Aquí se presenta la introducción al cues
                una encuesta para conocer...
                Esta encuesta durará aproximadamente…”
 Juan Pablo Cerda: Buen día mi nombre es Juan Pablo Cerda y estamos realizando una encuesta sobre servicio y preferencia de lugares para jugar billar y/o convivencia en eventos deportivos. ¿Sería tan amable de brindarnos 5 minutos de su tiempo?
+
+Leticia Flores: Hola, buenas tardes mi nombre es Leticia Flores y estoy realizando una encuesta sobre el servicio y la calidad del Pool & Billards. Por favor me puede apoyar contestando la siguiente encuensta. No le tomará más de 5 min. ¡Gracias!
+
 * **Preguntas de inicio:**
    * Datos generales (que sean pertinentes):
       * Edad (use rangos; hay personas sensibles a proporcionar su edad)
@@ -89,6 +92,10 @@ Juan Pablo Cerda
 ¿Le gusta jugar billar? (en caso de responder NO, finalice la encuesta)
 Si___  No___
 
+1.- ¿Le gusta jugar billar o ver los partidos de su deporte favorito por tv?
+ (Si respondió afirmativamente, continúe con la encuesta;
+               si no, finalice la encuesta)
+
 * **Preguntas pivote:**
    * Es una pregunta de filtro que se utiliza para determinar qué versión de pregunta se empleará.
                “¿Usted come yogurt?”
@@ -114,6 +121,9 @@ Diana Yáñez
 1.- ¿Usted toma café?
 Si___   No____
 (Si usted respondió que si, continué en la pregunta 2; si no, pase a la pregunta 8).
+
+Leticia Flores: 1.- ¿Le gusta jugar  billar?
+(Si usted respondió que si, continué en la pregunta 2; si no, pase a la pregunta 8)
 
 2.- ¿ Qué tipo de café bebe usted?
 __ Americano
@@ -167,7 +177,10 @@ Juan Pablo Cerda
 (En caso de responder NO pase a la pregunta 21)
 _____ Sí                                           _____ No
 		
+Leticia Flores:
+¿Recomendaría Pool & Billards?
 
+Si______ No_______
 
       * **Preguntas de Opción múltiple (una o varias opciones)**
          * Se ofrecen opciones de respuesta.
@@ -222,6 +235,11 @@ Juan Pablo Cerda
 ¿Con quién acostumbra visitarnos?
 _____ Familia              _____ Amigos              _____ Compañeros de trabajo
 
+Leticia Flores
+¿Que lugares de billar conoce usted?
+Bola 8_____  Pool & Billards_______ Rockola_____ Otro (especifique)__________
+
+
       * **Preguntas de Escalas**
          * Se presentan escalas de un polo a otro.
          * Siempre deben ser opciones impares: 3, 5, 7, 9 opciones.
@@ -250,6 +268,9 @@ Juan Pablo Cerda
 _____ 1 vez    _____ 2 veces	_____ 3 ó más veces
 
 
+Leticia Flores
+¿Con que frecuencia al mes vivista Pool & Billards?
+1 Vez_____ 2 Veces______ 3 veces________ Otro______
 
          * Se puede medir opinión o calidad
 
@@ -274,6 +295,9 @@ Juan Pablo Cerda
 ¿Cómo califica el servicio del pesonal de Pool & Billards?
 ___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
          * Se puede medir actitud o postura.
+Leticia Flores
+¿Como califica nuestro servicio de alimentos?
+Muy bueno_____ Bueno_____ Regular____ Malo______ Muy Malo________
 
                   El yogurt es un producto sano
                   ___Totalmente de acuerdo
@@ -296,6 +320,11 @@ ___ Divertido
 ___ Solo juego por hobbie
 ___ Nada Divertido
 ___ Solo juego por desestres
+
+Leticia Flores
+¿Cree que nuestras instalaciones estan bien ubicadas?
+Totalmente de acuerdo_____ De acuerdo______  En desacuerdo______ Totalmente en desacuerdo________
+
 
          * Se puede medir importancia de una variable.
 
@@ -324,6 +353,10 @@ En base a la experiencia, ¿Qué tan importante es para usted la relación preci
 	_____ Poco importante.
 	_____Nada importante.
 	_____Indistinto.
+Leticia Flores
+¿Que tan importante es para usted que tengamos más promociones?
+Muy importante_____  Importante_____ Poco Importante_____ Nada importante_______
+
 
          * Se puede medir intención de compra
 
@@ -347,7 +380,11 @@ ___ Lo podría considerar
 ___ Es probable que asista
 ___ Definitivamente asistire
 
-      * **Preguntas de Jerarquización**
+Leticia Flores
+¿Le gustaría asistir a un toreno de billar?
+Definitivamente asistiria____ Es probable que asista____ Estoy indeciso___Es probable que no asista____ No asistiria___ 
+
+      * **Preguntas de Jerarquización** 
          * Se pide al encuestado que jerarquice las opciones proporcionadas.
          * Puede ser por distintos criterios como: gusto, calidad, disponibilidad, precio, etc.
 
@@ -383,7 +420,16 @@ Enumere del 1 al 5 que es lo que más le gusta del Pool & Billards
 	_____ La ubicación
 	_____ Las promociones
 				
-						
+Leticia Flores
+Enumere del 1 al 5 que es lo que busca en un billar
+(Donde 1 es el valor máximo y 5 el valor minimo)
+
+____ Las instalaciones
+____ Los alimentos
+____ El horario
+____ El servicio
+____ Las promociones
+					
 
 
 * **Preguntas Abiertas (no estructuradas):**
@@ -417,6 +463,9 @@ Juan Pablo Cerda
 Por ultimo, ¿tiene alguna sugerencia que nos permita mejorar el servicio que brindamos en Pool & Billards?
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
+Leticia Flores
+Tiene algun comentario que nos pueda ayudar a mejorar nuestro servicio
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________. 
 ### Cierre
 Esta es la última sección del cuestionario. Para hacer un cierre adecuado, considere lo siguiente:
 * Termine la encuesta con un agradecimiento.
