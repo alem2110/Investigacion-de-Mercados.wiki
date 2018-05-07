@@ -64,6 +64,8 @@ Juan Pablo Cerda: Buen día mi nombre es Juan Pablo Cerda y estamos realizando u
 
 Leticia Flores: Hola, buenas tardes mi nombre es Leticia Flores y estoy realizando una encuesta sobre el servicio y la calidad del Pool & Billards. Por favor me puede apoyar contestando la siguiente encuensta. No le tomará más de 5 min. ¡Gracias!
 
+Sergio Alguiar: Buen día, mi nombre es Sergio Alguiar y estamos realizando una encuesta sobre la calidad y servicio que brindan los lugares donde venden tacos mañaneros, podrá brindarnos 5 minutos de su valioso tiempo. ¡Muchas gracias!
+
 * **Preguntas de inicio:**
    * Datos generales (que sean pertinentes):
       * Edad (use rangos; hay personas sensibles a proporcionar su edad)
@@ -96,6 +98,11 @@ Leticia Flores: Hola, buenas tardes mi nombre es Leticia Flores y estoy realizan
                Juan Pablo Cerda
                ¿Le gusta jugar billar? (en caso de responder NO, finalice la encuesta)
                Si___  No___
+
+               Sergio Alguiar
+               ¿Le gusta almorzar tacos mañaneros? (en caso negativo termine la encuesta)
+               Sí_____   No_____
+
 
 1.- ¿Le gusta jugar billar o ver los partidos de su deporte favorito por tv?
  (Si respondió afirmativamente, continúe con la encuesta;
@@ -152,6 +159,9 @@ Leticia Flores: Hola, buenas tardes mi nombre es Leticia Flores y estoy realizan
                finalice la encuesta)
                _____ Sí _____ No
 	
+               Sergio Alguiar
+               ¿Le gusta almorzar tacos mañaneros? (en caso de ser negativo finalice la encuesta)
+               ___Sí    ___No
 
 
 ### Cuerpo
@@ -194,6 +204,11 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                Leticia Flores:
                ¿Recomendaría Pool & Billards?
                Si______ No_______
+
+               Sergio Alguiar
+               ¿Conoce la Taquería Dos Chiles?
+               _____ Sí _____ No
+
 
       * **Preguntas de Opción múltiple (una o varias opciones)**
          * Se ofrecen opciones de respuesta.
@@ -255,6 +270,16 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                Bola 8_____  Pool & Billards_______ Rockola_____
                Otro (especifique)__________
 
+               Sergio Alguiar
+               ¿Cuáles son sus guisos favoritos?
+               _____Carne Asada
+               _____Picadillo
+               _____Deshebrada
+               _____Chicharrón
+               _____Rajas con queso
+               _____Asado
+               _____Otro ___________
+
 
       * **Preguntas de Escalas**
          * Se presentan escalas de un polo a otro.
@@ -289,6 +314,15 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                ¿Con que frecuencia al mes vivista Pool & Billards?
                1 Vez_____ 2 Veces______ 3 veces________ Otro______
 
+              Sergio Alguiar
+              ¿Qué tan seguido almuerza tacos mañaneros?
+              ___Siempre
+              ___Casi Siempre
+              ___Ocasionalmente
+              ___Casi nunca
+              ___Nunca
+
+
          * Se puede medir opinión o calidad
 
                   ¿Cómo calificaría nuestro yogurt?
@@ -313,6 +347,15 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                Juan Pablo Cerda
                ¿Cómo califica el servicio del pesonal de Pool & Billards?
                ___Muy bueno   ___Bueno ___Regula ___Malo  ___Muy Malo
+
+                Sergio Alguiar
+                ¿Como calificaría nuestros tacos?
+               ___Muy bueno
+               ___Bueno
+               ___Regular
+               ___Malo
+               ___Muy Malo
+
 
          * Se puede medir actitud o postura.
 
@@ -347,6 +390,14 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                ¿Cree que nuestras instalaciones estan bien ubicadas?
                Totalmente de acuerdo_____ De acuerdo______ 
                En desacuerdo______ Totalmente en desacuerdo________
+
+               Sergio Alguiar
+               ¿Qué tan satisfecho le parece almorzar tacos mañaneros
+               ___Totalmente satisfecho
+               ___Satisfecho
+               ___Regular
+               ___Poco satisfecho
+               ___Nada satisfecho
 
 
          * Se puede medir importancia de una variable.
@@ -387,6 +438,13 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                Muy importante_____  Importante_____ Poco Importante_____
                Nada importante_______
 
+               Sergio Alguiar
+               ¿Qué tan importante es que tengamos tortillas recién hechas en sus tacos mañaneros?
+               ___Muy importante
+               ___Importante
+               ___Moderadamente importante
+               ___ Poco importante
+               ___Nada importante
 
          * Se puede medir intención de compra
 
@@ -415,6 +473,14 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                ¿Le gustaría asistir a un toreno de billar?
                Definitivamente asistiria____ Es probable que asista____
                Estoy indeciso___Es probable que no asista____ No asistiria___ 
+
+               Sergio Alguiar
+               ¿Le gustaría venir a almorzar a taquería Dos Chiles?
+               ___Definitivamente iría
+               ___Es probable ir
+               ___Difícilmente iría
+               ___No iría
+
 
       * **Preguntas de Jerarquización** 
          * Se pide al encuestado que jerarquice las opciones proporcionadas.
@@ -465,6 +531,15 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
                ____ El servicio
                ____ Las promociones
 					
+               Sergio Alguiar
+               Enumere del 1 al 6 que es lo que mas le gusta de la taquería Dos Chiles
+               ___La calidad
+               ___El servicio
+               ___Los guisos
+               ___Las instalaciones
+               ___La ubicación
+               ___Las salsas
+
 
 
 * **Preguntas Abiertas (no estructuradas):**
@@ -499,6 +574,10 @@ A continuación se describen los tipos de  preguntas que se pueden emplear. Su u
 
                Leticia Flores
                Tiene algun comentario que nos pueda ayudar a mejorar nuestro servicio
+
+               Sergio Alguiar
+               ¿En que cree que debamos mejorar en taquería Dos Chiles?
+
 
 ### Cierre
 Esta es la última sección del cuestionario. Para hacer un cierre adecuado, considere lo siguiente:
